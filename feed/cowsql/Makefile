@@ -1,12 +1,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=cowsql
-PKG_VERSION:=1.15.9
+PKG_VERSION:=1.15.10
 PKG_RELEASE:=1
 
 PKG_SOURCE:=cowsql-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/cowsql/cowsql/tar.gz/refs/tags/v$(PKG_VERSION)?
-PKG_HASH:=257aee775f68fd145bfae012dc394fdf62c2f97f0360b0bcf6bd1f66bc58ca04
+PKG_HASH:=011b7b3c8c08dd0e112f4d0e3414c8790505839668b8da8f17e85b61ed0ee4ea
 PKG_BUILD_DIR:=$(BUILD_DIR)/cowsql-$(PKG_VERSION)
 
 PKG_MAINTAINER:=cmspam
