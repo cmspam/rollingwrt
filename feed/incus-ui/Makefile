@@ -1,15 +1,15 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=incus-ui
-PKG_VERSION:=7.7
+PKG_VERSION:=7.8
 # Build stamp of the upstream incus-ui-canonical .deb. The update bumper resolves
 # the newest version, stamp and hash from the Zabbly Packages index.
-PKG_DEB_STAMP:=202612061644
+PKG_DEB_STAMP:=202612181624
 PKG_RELEASE:=1
 
 PKG_SOURCE:=incus-ui-canonical_$(PKG_VERSION)-debian13-$(PKG_DEB_STAMP)_amd64.deb
 PKG_SOURCE_URL:=https://pkgs.zabbly.com/incus/stable/pool/main/i/incus
-PKG_HASH:=cf3144a3b8243099c21a5353c448b87a8a59f08cbcf9dfd809cdf97e76a57884
+PKG_HASH:=9e21f619a1dd25fe536223fdf4a30ba3b1db95b9cd4443fb974c21cb3420363b
 
 PKG_MAINTAINER:=cmspam
 PKG_LICENSE:=AGPL-3.0-only
